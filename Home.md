@@ -1,4 +1,8 @@
-# Welcome to the prime-re.github.io wiki!
+![Prime-RE](images/logo.png)
+
+# Welcome to the prime-re wiki!
+
+
 
 
 
