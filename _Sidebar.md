@@ -1,4 +1,4 @@
-### Processing
+### How to process ?
 - [Structural preprocessing](#structpreproc)
 - Structural analysis
 - Functional preprocessing
