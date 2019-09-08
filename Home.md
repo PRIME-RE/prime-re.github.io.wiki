@@ -2,6 +2,7 @@
 
 # Welcome to the prime-re wiki!
 
+Find the links to the resources [here](https://prime-re.github.io)
 
 
 
