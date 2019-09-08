@@ -1,11 +1,6 @@
-### [Structural preprocessing](#structpreproc)
-  
-  - [What is it about?](#structdescription)
-  - [Issues linked to NHP imaging](#structissues)
-  - [Steps](#structsteps)
-      - [Preparation of data (Cropping, deoblique…)](#structpreparation)
-      - [Registration to template](#structregistration)
-      - [Brain extraction / skull stripping](#structextraction)
-      - [Segmentation (GM, WM, CSF? Subcortical?bone, non brain soft tissue? air?)](#structsegmentation)
-      - [Surface generation](#structsurf)
-      - [Morphometry measures (thickness, curvature etc)](#structmeasures)
+#[Structural preprocessing](#structpreproc)
+# Structural analysis
+# Functional preprocessing
+# Functional analysis
+# Diffusion preprocessing
+# Diffusion analysis
