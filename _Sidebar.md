@@ -1,4 +1,4 @@
-[Home](PRIMatE Ressource Exchange Wiki)
+[Home](Home)
 
 ### How to process ?
 - [Structural preprocessing](Structural-preprocessing)
