@@ -1,6 +1,7 @@
-#[Structural preprocessing](#structpreproc)
-# Structural analysis
-# Functional preprocessing
-# Functional analysis
-# Diffusion preprocessing
-# Diffusion analysis
+### Processing
+- [Structural preprocessing](#structpreproc)
+- Structural analysis
+- Functional preprocessing
+- Functional analysis
+- Diffusion preprocessing
+- Diffusion analysis
