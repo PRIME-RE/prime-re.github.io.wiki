@@ -1,5 +1,5 @@
 ### How to process ?
-- [Structural preprocessing](/Structural-preprocessing)
+- [Structural preprocessing](Structural-preprocessing)
 - Structural analysis
 - Functional preprocessing
 - Functional analysis
