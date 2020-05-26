@@ -1,6 +1,7 @@
-[Home](Home)
+[Back to PRIME-RE](https://prime-re.github.io/)
 
-### Jumping around the guide..
+### Wiki
+[Wiki start page](Home)
 
 A. [Why the interest in NHP neuroimaging?](NHP-Interest)   
 B. [Why is NHP MRI data so challenging?](NHP-Issues)  
