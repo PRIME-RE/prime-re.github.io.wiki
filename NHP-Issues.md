@@ -12,11 +12,11 @@ Several lengthy steps are necessary before being able to put a NHP individual in
 
 * **MR coil decision**: Whether to build a home-made coil, buy a non-human primate coil already designed by a company or another lab, or to use clinical coils designed for humans (See Figure 1 below for examples). This is in contrast with human MRI scans where a highly standardized birdcage coil is typically used and broadly available. Unfortunately, due to different head size and shape (one obvious difference between human and NHPs such as macaque or baboon is the elongated of ape’s mouth), those human coils are far from optimal from NHP studies and may even not fit one ape head even if the ape brain is much smaller than the human brain! As a result, NHP MRI data often shows huge intensity inhomogeneity due to the inadequacy of the head size and the coil elements positioning (Figure 2). Surface coil may also be chosen for NHP MRIs, especially in the case of scanning using headpost or stereotaxic frames. The advantage of surface coils is the very strong receive signal in the vicinity of the coil but at the expense of a high intensity bias field. This strong intensity bias field, if not well taken care of (see part C 5.), will be problematic for processing stages such as skull stripping, registration and normalization. Also depending on the acquisition set-up, the head of the NHP individual may be far from the magnet isocenter, leading to image distortions due to the gradient non linearity in such areas.
 
-<p align="center"><img src="https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/images/Fig1-NHP_Coils.png" width="400"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/wiki_images/Fig1-NHP_Coils.png" width="400"></p>
 
 **Figure 1**: Different examples of acquisition setups with different coils: A: Macaque 24-channel receive coil for 3T clinical scanner (Autio et al. NeuroImage (2020)), B: Human knee coil used for animal imaging at 3T (here with a rabbit brain, works for macaque too!) (Park et al. J Korean Soc Radiol (2017)), C: 8Tx/24Rx monkey coil for 7T MRI (Gilbert et al. NeuroImage (2016)), D: Embedded 8-channel coil for 3T imaging in a clinical scanner (Janssens et al. NeuroImage (2012)), E: Quadrature volume coil for monkey in sphinx position at 3T (Roopnariane et al. Concepts in Magn Reson part B (2012)), F: Monkey sitting in sphinx position for an awake fMRI experiment using an 8 channel phased array coil (Cotterau et al. Cereb. Cortex (2017)) 
 
-<p align="center"><img src="https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/images/Fig2-Bias_example.png" width="400"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/wiki_images/Fig2-Bias_example.png" width="400"></p>
 
 **Figure 2**: Example of strong intensity bias due to the use of surface coils for acquisition. Note how the thick temporal muscles “blocks” signal to the receive coil from the brain, diminishing SNR towards the center of the brain 
 
@@ -32,7 +32,7 @@ Review: Wu et al. NMR Biomed (2004).
 
 * **Variable Field-of-View (FOV)**: Animal sizes vary greatly across species (e.g. macaque, marmoset etc.) but also within the same species (e.g. male vs female, older vs younger). See for instance the size of the temporal muscles in older males compared to young females (Figure 3). Depending on the size heterogeneity within the population being scanned, acquisition parameters must be optimized to adjust the field-of-view to each animal caliber and therefore different parameter settings may exist for a single study.  This parameter heterogeneity may differ even more so between sites. In addition, due to the high size of the matrix, for very high resolution acquisitions (0.4mm isotropic for instance), the FOV is often very tight around the head of the animal and a folding of the image is almost inevitable. One strategy is to tilt the FOV so that the folding only compromises the non-brain areas. The resulting images will be oblique, and additional pre-processing steps will need to be implemented (see details on how to handle oblique acquisitions in section C 1).
 
-<p align="center"><img src="https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/images/Fig3-MvsF_macaque.png" width="400"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/wiki_images/Fig3-MvsF_macaque.png" width="400"></p>
 
 **Figure 3**: Anatomical differences between female and male macaques: left: T1w image of a female macaque. Right: T1w image of a male macaque with much bigger temporal muscles. Of note the male specimen on the right was involved in an awake fMRI experiment and was implanted with a headpost before this MRI scan.
 
@@ -40,7 +40,7 @@ Review: Wu et al. NMR Biomed (2004).
 
 * **Subject Motion**: Less motion than in human if anesthesia is used, more motion if it is awake scanning of a non-compliant individual despite using headpost. In awake scans, the naturalistic viewing paradigm (e.g. movies, Inscapes, etc.) appears to improve the head motion as compared to resting state  (Figure 4).
 
-<p align="center"><img src="https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/images/Fig4-anesthesiaMRI.png" width="400"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/wiki_images/Fig4-anesthesiaMRI.png" width="400"></p>
 
 **Figure 4**: Examples of head motion (Framewise displacement) in awake and anesthetized scans in macaque (Top). Compared to resting state, the naturalistic viewing paradigm (e.g. movies, Inscapes) improves the head motion in awake scans (Bottom).
 
