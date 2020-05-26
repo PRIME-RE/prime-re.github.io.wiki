@@ -2,8 +2,9 @@
 # A Primer on NHP-MRI Data Processing 
 ### PRIME-RE wiki for the Perplexed and Frustrated...
 
-Initial contributions by: Kep Kee Loh, Julien Sein, Ting Xu, & Rogier Mars       
-
+Initial contributions: Kep Kee Loh, Julien Sein, Ting Xu, & Rogier Mars       
+Further contributions: Chris Klink     
+ 
 This is **not** meant as a definitive guide. We welcome the community to keep complementing, improving, and correcting this wiki. This could be the information you wish you had when *you* started out with NHP-MRI. 
 ***
 
