@@ -1,6 +1,6 @@
 [Home](Home)
 
-### Quicklinks
+### Jumping around the guide..
 
 A. [Why the interest in NHP neuroimaging?](NHP-Interest)   
 B. [Why is NHP MRI data so challenging?](NHP-Issues)  
