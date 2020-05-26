@@ -11,19 +11,13 @@ Setting out on processing your first NHP data set can be a daunting affair, even
 
 ### Main Sections of the Guide
 
-A. Why the interest in NHP neuroimaging?
-
-B. Why is NHP neuroimaging research/data so perplexing and challenging?
-
-C. What are the typical challenges encountered during NHP MR processing and how to deal with them?
-
-D. Main steps in NHP **structural** data processing and available PRIME-RE tools
-
-E. Main steps in NHP **functional** data processing and available PRIME-RE tools
-
-F. Main steps in NHP **diffusion** data processing and available PRIME-RE tools
-
-G. Cross-species comparisons and available PRIME-RE tools
+A. [Why the interest in NHP neuroimaging?](NHP-Interest)   
+B. [Why is NHP MRI data so challenging?](NHP-Issues)  
+C. [Typical Challenges and how to deal with them?](Challenges-strategies)  
+D. [Structural data processing steps and PRIME-RE tools?](Structural-processing)  
+E. [Functional data processing steps and PRIME-RE tools?](Functional-processing)  
+F. [Diffusion data processing steps and PRIME-RE tools?](Diffusion-processing)  
+G. [Cross-species comparisons and PRIME-RE tools](Crossspecies-comparisons) 
 
 
 
