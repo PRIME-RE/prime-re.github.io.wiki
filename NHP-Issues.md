@@ -1,4 +1,4 @@
-## B. Why is NHP neuroimaging research and data so perplexing and challenging?
+## B. Why is NHP neuroimaging research and data so challenging?
 
 Even though the main gist of this guide concerns data processing, it is worthwhile to understand some of the pre-data processing issues related to NHP neuroimaging as these will give valuable insights into the source of the data processing issues that are typically encountered.
 
