@@ -1,4 +1,4 @@
-# Structural preprocessing
+# Structural processing
 <a name="structdescription"></a> 
 ## What is it about?
 Several steps to obtain a segmented brain with possibility to create surfaces
