@@ -1,5 +1,5 @@
 ![Prime-RE](https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/images/social_preview_image.png)
-# A Primer on NHP-MRI Data Processing 
+# A Primer on NHP-MRI 
 ### PRIME-RE wiki for the Perplexed and Frustrated...
 
 Initial contributions: Kep Kee Loh, Julien Sein, Ting Xu, & Rogier Mars       
