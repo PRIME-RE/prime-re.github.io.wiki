@@ -1,4 +1,5 @@
-![Prime-RE](https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/images/social_preview_image.png)
+<p align="center"> <img height="300" src="https://raw.githubusercontent.com/PRIME-RE/prime-re.github.io/master/images//logo3.png"></p>
+
 # A Primer on NHP-MRI 
 ### PRIME-RE wiki for the Perplexed and Frustrated...
 
