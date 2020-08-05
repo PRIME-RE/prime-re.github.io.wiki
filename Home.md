@@ -6,7 +6,9 @@
 Initial contributions: Kep Kee Loh, Julien Sein, Ting Xu, & Rogier Mars       
 Further contributions: Chris Klink     
  
-This is **not** meant as a definitive guide. We welcome the community to keep complementing, improving, and correcting this wiki. This could be the information you wish you had when *you* started out with NHP-MRI. 
+This is **not** meant as a definitive guide. We welcome the community to keep complementing, improving, and correcting this wiki. However, we have chosen to not make the wiki completely open to the public. You can request writing access of submit an update proposal by filing [an issue](https://github.com/PRIME-RE/prime-re.github.io/issues/new?assignees=&labels=wiki&template=wiki-update-or-access.md&title=Wiki+update+or+access)
+
+Together, we can make this the information you wish you had when *you* started out with NHP-MRI. 
 ***
 
 ## Welcome to the jungle of NHP MRI data!
